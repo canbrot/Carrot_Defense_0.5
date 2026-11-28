@@ -18,7 +18,7 @@ from datos import (
     ESTADISTICAS_TORRE,
     DIFICULTADES,
 )
-from entidades import Torre
+from entidades_struc import Torre
 from motor import Juego
 import interfaz
 import panel_ia
